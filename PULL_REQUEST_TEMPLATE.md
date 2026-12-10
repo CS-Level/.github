@@ -46,5 +46,7 @@ AB#
 
 - [ ] Mi código sigue las convenciones del repositorio
 - [ ] He actualizado la documentación si es necesario
+- [ ] Reglas de negocio: `docs/negocio.md` actualizado en esta PR, o no cambia ninguna regla
+- [ ] Contexto de AirCare: PR de AirCare.Context enlazada, o no cambia ningún flujo, término del glosario ni pregunta abierta
 - [ ] No hay secretos hardcodeados
 - [ ] La PR está vinculada a un work item
